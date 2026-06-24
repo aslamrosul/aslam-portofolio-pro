@@ -1,0 +1,327 @@
+<!doctype html>
+<html lang="id" data-theme="dark">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#070a12" />
+  <meta name="description" content="Portfolio profesional Aslam Rosul Ahmad — Full-Stack Developer, Cybersecurity Enthusiast, mahasiswa Teknik Informatika Politeknik Negeri Malang." />
+  <meta property="og:title" content="Aslam Rosul Ahmad — Full-Stack Developer Portfolio" />
+  <meta property="og:description" content="Portfolio project web, mobile, IoT, cloud, machine learning, dashboard, dan cybersecurity." />
+  <meta property="og:image" content="assets/profile-aslam.jpg" />
+  <title>Aslam Rosul Ahmad — Professional Portfolio</title>
+  <link rel="icon" href="assets/profile-aslam.jpg" />
+  <link rel="preload" as="image" href="assets/project-astraea.png" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div class="noise" aria-hidden="true"></div>
+  <div class="cursor" aria-hidden="true"></div>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <div class="loader" id="loader" aria-label="Loading portfolio">
+    <div class="loader-grid"></div>
+    <div class="loader-inner">
+      <span class="loader-tag">LOAD ASLAM</span>
+      <strong>Preparing the grid</strong>
+      <div class="loader-bar"><span></span></div>
+      <small>portfolio • systems • code • security</small>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <header class="topbar" id="topbar">
+    <a href="#home" class="brand" aria-label="Go to home">
+      <span class="brand-mark">AR</span>
+      <span class="brand-copy"><b>Aslam</b><small>Rosul Ahmad</small></span>
+    </a>
+    <nav class="nav-links" aria-label="Main navigation">
+      <a href="#home" data-i18n="nav.home">Home</a>
+      <a href="#about" data-i18n="nav.about">About</a>
+      <a href="#projects" data-i18n="nav.projects">Projects</a>
+      <a href="#stack" data-i18n="nav.stack">Stack</a>
+      <a href="#journey" data-i18n="nav.journey">Journey</a>
+      <a href="#contact" data-i18n="nav.contact">Contact</a>
+    </nav>
+    <div class="top-actions">
+      <button class="hud-btn search-trigger" id="quickSearchBtn" aria-label="Open quick search">⌘K</button>
+      <button class="hud-btn" id="langBtn" aria-label="Switch language">ID</button>
+      <button class="hud-btn" id="themeBtn" aria-label="Toggle theme">☾</button>
+      <a class="top-cta" href="https://aslamra.vercel.app/cv.pdf" target="_blank" rel="noreferrer" data-i18n="nav.cv">Download CV</a>
+      <button class="menu-btn" id="menuBtn" aria-label="Open menu"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+
+
+  <aside class="floating-contact-rail" aria-label="Quick contact links">
+    <span class="contact-rail-title">Connect</span>
+    <a class="contact-icon gmail" href="mailto:nvrsrndrmrx@gmail.com" aria-label="Email Aslam">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 5.75A2.75 2.75 0 0 1 6.25 3h11.5a2.75 2.75 0 0 1 2.75 2.75v12.5A2.75 2.75 0 0 1 17.75 21H6.25a2.75 2.75 0 0 1-2.75-2.75V5.75Zm2.25-.25 6.25 5.1 6.25-5.1H5.75Zm12.75 2.28-5.72 4.67a1.2 1.2 0 0 1-1.56 0L5.5 7.78v10.47c0 .41.34.75.75.75h11.5c.41 0 .75-.34.75-.75V7.78Z"/></svg>
+      <span>Gmail</span>
+    </a>
+    <a class="contact-icon github" href="https://github.com/aslamrosul" target="_blank" rel="noreferrer" aria-label="Open GitHub profile">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .9A11.1 11.1 0 0 0 .9 12c0 4.9 3.18 9.05 7.6 10.52.56.1.76-.24.76-.54v-1.9c-3.1.67-3.75-1.32-3.75-1.32-.5-1.28-1.23-1.62-1.23-1.62-1-.69.08-.68.08-.68 1.11.08 1.7 1.14 1.7 1.14.99 1.69 2.6 1.2 3.23.92.1-.72.39-1.2.7-1.48-2.47-.28-5.08-1.24-5.08-5.52 0-1.22.44-2.22 1.15-3-.12-.28-.5-1.42.1-2.96 0 0 .94-.3 3.06 1.15A10.6 10.6 0 0 1 12 6.34c.95 0 1.9.13 2.79.37 2.12-1.45 3.05-1.15 3.05-1.15.6 1.54.22 2.68.1 2.96.72.78 1.15 1.78 1.15 3 0 4.29-2.61 5.23-5.1 5.51.4.35.76 1.03.76 2.08v3.08c0 .3.2.65.77.54A11.1 11.1 0 0 0 12 .9Z"/></svg>
+      <span>GitHub</span>
+    </a>
+    <a class="contact-icon linkedin" href="https://www.linkedin.com/in/aslamrosul/" target="_blank" rel="noreferrer" aria-label="Open LinkedIn profile">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5.2 7.4a2.2 2.2 0 1 1 0-4.4 2.2 2.2 0 0 1 0 4.4ZM3.4 21h3.6V8.8H3.4V21Zm5.8 0h3.6v-6.6c0-1.75.32-3.45 2.5-3.45 2.15 0 2.18 2.01 2.18 3.56V21h3.6v-7.32c0-3.59-.77-6.35-4.97-6.35-2.02 0-3.37 1.1-3.92 2.15h-.05v-1.7H9.2V21Z"/></svg>
+      <span>LinkedIn</span>
+    </a>
+    <a class="contact-icon website" href="https://aslamra.vercel.app/" target="_blank" rel="noreferrer" aria-label="Open portfolio website">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5A9.5 9.5 0 1 0 12 21.5 9.5 9.5 0 0 0 12 2.5Zm6.92 8.5h-3.05a15.5 15.5 0 0 0-1.04-5.1A7.53 7.53 0 0 1 18.92 11ZM12 4.5c.6.82 1.55 2.73 1.83 6.5h-3.66c.28-3.77 1.23-5.68 1.83-6.5ZM4.58 13h3.56c.12 2.14.47 3.85.94 5.1A7.52 7.52 0 0 1 4.58 13Zm3.56-2H4.58a7.52 7.52 0 0 1 4.5-5.1A15.5 15.5 0 0 0 8.14 11ZM12 19.5c-.6-.82-1.55-2.73-1.83-6.5h3.66c-.28 3.77-1.23 5.68-1.83 6.5Zm2.92-1.4c.47-1.25.82-2.96.94-5.1h3.56a7.52 7.52 0 0 1-4.5 5.1Z"/></svg>
+      <span>Web</span>
+    </a>
+  </aside>
+
+  <aside class="mobile-drawer" id="mobileDrawer" aria-label="Mobile menu">
+    <a href="#home" data-i18n="nav.home">Home</a>
+    <a href="#about" data-i18n="nav.about">About</a>
+    <a href="#projects" data-i18n="nav.projects">Projects</a>
+    <a href="#stack" data-i18n="nav.stack">Stack</a>
+    <a href="#journey" data-i18n="nav.journey">Journey</a>
+    <a href="#blog" data-i18n="nav.blog">Blog</a>
+    <a href="#contact" data-i18n="nav.contact">Contact</a>
+    <a href="#admin-login">Admin</a>
+  </aside>
+
+  <main id="publicApp">
+    <section id="home" class="hero section-shell">
+      <div class="grid-floor" aria-hidden="true"></div>
+      <div class="hero-track" aria-hidden="true"><span></span><span></span><span></span></div>
+      <div class="hero-copy reveal">
+        <p class="kicker"><span></span><b data-i18n="hero.kicker">Polinema Informatics • Since 2023</b></p>
+        <h1>
+          <span data-i18n="hero.line1">Build</span>
+          <span data-i18n="hero.line2">Secure</span>
+          <span data-i18n="hero.line3">Ship</span>
+        </h1>
+        <p class="hero-name">Aslam Rosul Ahmad</p>
+        <p class="hero-role" data-i18n="hero.role">Full-Stack Developer | Cybersecurity Enthusiast | Undergraduate Computer Science at State Polytechnic of Malang</p>
+        <p class="hero-desc" data-i18n="hero.desc">Saya membangun web, mobile, dashboard, IoT, cloud analytics, dan sistem yang aman dengan pengalaman visual yang rapi.</p>
+        <div class="hero-actions">
+          <a href="#projects" class="btn-primary magnet" data-i18n="hero.projects">Explore Projects</a>
+          <a href="#contact" class="btn-ghost magnet" data-i18n="hero.contact">Contact Me</a>
+          <a href="#admin-login" class="btn-line magnet">Admin</a>
+        </div>
+      </div>
+
+      <div class="hero-stage reveal delay-1" data-tilt>
+        <div class="stage-status">
+          <span class="live-dot"></span>
+          <strong>Real project portfolio</strong>
+          <small>Web • IoT • Mobile • Security</small>
+        </div>
+        <div class="profile-frame" id="profileLock">
+          <img src="assets/profile-aslam.jpg" alt="Foto profil Aslam Rosul Ahmad" />
+          <div class="profile-scan"></div>
+          <button class="lock-chip" id="lockHero">tap to lock</button>
+        </div>
+        <div class="floating-stat stat-one"><small>main stack</small><b>Next.js</b></div>
+        <div class="floating-stat stat-two"><small>cloud</small><b>AWS + MQTT</b></div>
+        <div class="floating-stat stat-three"><small>security</small><b>Pentesting</b></div>
+      </div>
+
+      <div class="side-social contact-pills reveal delay-2" aria-label="Hero contact links">
+        <a href="mailto:nvrsrndrmrx@gmail.com"><span>✉</span> Gmail</a>
+        <a href="https://github.com/aslamrosul" target="_blank" rel="noreferrer"><span>⌘</span> GitHub</a>
+        <a href="https://www.linkedin.com/in/aslamrosul/" target="_blank" rel="noreferrer"><span>in</span> LinkedIn</a>
+        <a href="https://aslamra.vercel.app/" target="_blank" rel="noreferrer"><span>↗</span> Portfolio</a>
+      </div>
+    </section>
+
+    <section class="velocity-strip reveal" aria-label="Portfolio summary">
+      <div class="strip-card"><span>01</span><b>5+</b><small data-i18n="stats.projects">Major Projects</small></div>
+      <div class="strip-card"><span>02</span><b>IoT</b><small>Smart City + Cloud</small></div>
+      <div class="strip-card"><span>03</span><b>ML</b><small>Mobile Classification</small></div>
+      <div class="strip-card"><span>04</span><b>Admin</b><small>Editable Portfolio CMS</small></div>
+      <div class="strip-card"><span>05</span><b>ID/EN</b><small>Multi Language</small></div>
+    </section>
+
+    <section class="marquee" aria-hidden="true">
+      <div>
+        <span>Next.js</span><span>TypeScript</span><span>Laravel</span><span>AWS EC2</span><span>MQTT</span><span>DynamoDB</span><span>Flutter</span><span>TensorFlow</span><span>Supabase</span><span>Cybersecurity</span>
+      </div>
+      <div>
+        <span>Next.js</span><span>TypeScript</span><span>Laravel</span><span>AWS EC2</span><span>MQTT</span><span>DynamoDB</span><span>Flutter</span><span>TensorFlow</span><span>Supabase</span><span>Cybersecurity</span>
+      </div>
+    </section>
+
+    <section id="about" class="message-section section-shell">
+      <div class="section-pin reveal">
+        <p class="kicker"><span></span><b>01 / MESSAGE</b></p>
+        <h2><span class="marker-swipe" data-i18n="about.title">Message from Aslam</span></h2>
+      </div>
+      <div class="message-grid">
+        <div class="message-copy reveal">
+          <p data-i18n="about.body">Saya Aslam Rosul Ahmad, mahasiswa Politeknik Negeri Malang jurusan Teknik Informatika. Saya tertarik pada pengembangan web dan mobile, analisis data, IoT, cloud, serta keamanan siber. Bagi saya, teknologi bukan hanya membuat sesuatu berfungsi, tetapi memastikan sistem efisien, aman, scalable, dan bermanfaat.</p>
+          <blockquote data-i18n="about.quote">“Build systems that work, feel sharp, and can be trusted.”</blockquote>
+          <div class="signature">Aslam RA</div>
+        </div>
+        <div class="mosaic reveal delay-1">
+          <article><img src="assets/project-astraea.png" alt="ASTRAEA dashboard screenshot"><span>ASTRAEA</span></article>
+          <article><img src="assets/project-leafy.webp" alt="Leafy mobile app screenshot"><span>Leafy</span></article>
+          <article><img src="assets/project-photolabku.webp" alt="PhotoLabKu dashboard screenshot"><span>PhotoLabKu</span></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="focus-section section-shell">
+      <div class="split-title reveal">
+        <h2><span>ON</span><span>CODE</span></h2>
+        <p data-i18n="focus.desc">Bidang yang saya gunakan untuk mengubah project kampus dan eksperimen pribadi menjadi sistem yang terlihat siap produksi.</p>
+      </div>
+      <div class="focus-grid" id="focusGrid"></div>
+    </section>
+
+    <section id="projects" class="projects-section section-shell">
+      <div class="section-heading reveal">
+        <p class="kicker"><span></span><b>02 / PROJECT GARAGE</b></p>
+        <h2 data-i18n="projects.title">Featured Systems</h2>
+        <p data-i18n="projects.desc">Project terbaik disusun seperti gallery system: tampil visual, jelas problem-solution, dan bisa dibuka sebagai case study.</p>
+      </div>
+
+      <div class="project-control reveal">
+        <div class="filter-tabs" id="filterTabs"></div>
+        <label class="search-box"><span>⌕</span><input id="projectSearch" type="search" placeholder="Search project / technology" /></label>
+      </div>
+
+      <div class="featured-system reveal" id="featuredSystem"></div>
+      <div class="project-grid" id="projectGrid"></div>
+    </section>
+
+    <section class="hall-section section-shell">
+      <div class="hall-copy reveal">
+        <p class="kicker"><span></span><b>03 / HALL OF SYSTEMS</b></p>
+        <h2 data-i18n="hall.title">Screenshots that tell the story.</h2>
+        <p data-i18n="hall.desc">Setiap gambar dipakai sebagai bukti visual: dashboard real-time, mobile ML, kiosk SaaS, portal berita, dan pelaporan Laravel.</p>
+      </div>
+      <div class="hall-rail reveal delay-1" id="hallRail"></div>
+    </section>
+
+    <section id="stack" class="stack-section section-shell">
+      <div class="section-heading reveal">
+        <p class="kicker"><span></span><b>04 / TECH TELEMETRY</b></p>
+        <h2 data-i18n="stack.title">Technology Stack</h2>
+        <p data-i18n="stack.desc">Dikelompokkan agar recruiter/client langsung paham kekuatan teknis dan area yang sedang dikembangkan.</p>
+      </div>
+      <div class="stack-grid" id="stackGrid"></div>
+    </section>
+
+    <section id="journey" class="journey-section section-shell">
+      <div class="split-title reveal">
+        <h2><span>BUILD</span><span>PATH</span></h2>
+        <p data-i18n="journey.desc">Perjalanan dari project akademik sampai sistem dashboard, IoT, dan fullstack yang lebih kompleks.</p>
+      </div>
+      <div class="journey-road" id="journeyRoad"></div>
+    </section>
+
+    <section id="blog" class="blog-section section-shell">
+      <div class="section-heading reveal">
+        <p class="kicker"><span></span><b>05 / NOTES</b></p>
+        <h2 data-i18n="blog.title">Blog & Learning Notes</h2>
+        <p data-i18n="blog.desc">Area untuk menulis catatan belajar, case study, dan dokumentasi problem solving.</p>
+      </div>
+      <div class="blog-grid" id="blogGrid"></div>
+    </section>
+
+    <section id="contact" class="contact-section section-shell">
+      <div class="contact-panel reveal">
+        <div>
+          <p class="kicker"><span></span><b>06 / CONTACT</b></p>
+          <h2 data-i18n="contact.title">Let’s build something meaningful.</h2>
+          <p data-i18n="contact.desc">Hubungi saya untuk kolaborasi project, magang, diskusi teknologi, atau pengembangan aplikasi.</p>
+          <div class="contact-links">
+            <a href="mailto:nvrsrndrmrx@gmail.com">nvrsrndrmrx@gmail.com</a>
+            <a href="https://github.com/aslamrosul" target="_blank" rel="noreferrer">github.com/aslamrosul</a>
+            <a href="https://www.linkedin.com/in/aslamrosul/" target="_blank" rel="noreferrer">linkedin.com/in/aslamrosul</a>
+            <a href="https://aslamra.vercel.app/" target="_blank" rel="noreferrer">aslamra.vercel.app</a>
+          </div>
+        </div>
+        <form id="contactForm" class="contact-form">
+          <input name="name" type="text" data-i18n-placeholder="form.name" placeholder="Name" required />
+          <input name="email" type="email" placeholder="Email" required />
+          <input name="subject" type="text" data-i18n-placeholder="form.subject" placeholder="Subject" required />
+          <textarea name="message" data-i18n-placeholder="form.message" placeholder="Message" required></textarea>
+          <button class="btn-primary" type="submit" data-i18n="form.send">Send Message</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <section id="adminApp" class="admin-app" hidden>
+    <div class="admin-login" id="adminLogin">
+      <a href="#home" class="admin-back">← Back to portfolio</a>
+      <form id="loginForm" class="login-card">
+        <span class="brand-mark">AR</span>
+        <h1>Admin Control Room</h1>
+        <p>Kelola isi portfolio, project, skill, blog, pesan, dan setting website.</p>
+        <label>Email<input name="email" type="email" value="admin@aslam.dev" required></label>
+        <label>Password<input name="password" type="password" value="aslam123" required></label>
+        <button class="btn-primary" type="submit">Login Admin</button>
+        <small>Demo: admin@aslam.dev / aslam123</small>
+      </form>
+    </div>
+
+    <div class="admin-dashboard" id="adminDashboard" hidden>
+      <aside class="admin-sidebar">
+        <div class="admin-brand"><span class="brand-mark">AR</span><b>Admin</b></div>
+        <button data-admin-tab="overview" class="active">Overview</button>
+        <button data-admin-tab="profile">Profile</button>
+        <button data-admin-tab="projects">Projects</button>
+        <button data-admin-tab="education">Education</button>
+        <button data-admin-tab="skills">Skills</button>
+        <button data-admin-tab="experience">Experience</button>
+        <button data-admin-tab="blog">Blog</button>
+        <button data-admin-tab="messages">Messages</button>
+        <button data-admin-tab="settings">Settings</button>
+        <button id="logoutBtn" class="danger-btn">Logout</button>
+      </aside>
+      <div class="admin-main">
+        <header class="admin-top">
+          <div><small>Aslam Portfolio CMS</small><h2 id="adminTitle">Overview</h2></div>
+          <div class="admin-actions"><button class="hud-btn" id="adminThemeBtn">☾</button><a class="top-cta" href="#home">Public Site</a></div>
+        </header>
+        <div id="adminContent" class="admin-content"></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="modal" id="projectModal" hidden>
+    <div class="modal-backdrop" data-close-modal></div>
+    <article class="case-modal" role="dialog" aria-modal="true" aria-label="Project detail">
+      <button class="modal-close" data-close-modal>×</button>
+      <div id="modalContent"></div>
+    </article>
+  </div>
+
+  <div class="quick-search" id="quickSearch" hidden>
+    <div class="quick-backdrop" data-close-search></div>
+    <div class="quick-panel">
+      <input id="quickInput" type="search" placeholder="Search projects, skills, pages..." />
+      <div id="quickResults"></div>
+    </div>
+  </div>
+
+  <div class="modal" id="adminModal" hidden>
+    <div class="modal-backdrop" data-close-admin></div>
+    <form id="adminEditForm" class="admin-edit-modal" role="dialog" aria-modal="true">
+      <button type="button" class="modal-close" data-close-admin>×</button>
+      <h2 id="editModalTitle">Edit</h2>
+      <div id="editModalFields"></div>
+      <button class="btn-primary" type="submit">Save Changes</button>
+    </form>
+  </div>
+
+  <footer class="footer">
+    <div class="footer-big">ALWAYS SHIPPING</div>
+    <div class="footer-row">
+      <span>© <span id="year"></span> Aslam Rosul Ahmad</span>
+      <a href="#admin-login">Admin</a>
+      <a href="mailto:nvrsrndrmrx@gmail.com">Business enquiries</a>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
