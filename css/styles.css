@@ -1118,3 +1118,145 @@ html[data-theme="light"] .floating-contact-rail { background: rgba(255,255,255,.
   .contact-pills { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); width: 100%; }
   .contact-pills a { justify-content: center; }
 }
+
+/* =========================================================
+   Hero Pro Tuning v2
+   - tighter first fold
+   - safer floating contact placement
+   - better anchor offset under fixed navbar
+   ========================================================= */
+html { scroll-padding-top: 96px; }
+section[id] { scroll-margin-top: 96px; }
+
+@media (min-width: 1041px) {
+  .topbar {
+    top: 14px;
+    width: min(1140px, calc(100vw - 40px));
+    height: 64px;
+    padding: 0 12px;
+  }
+  .topbar.scrolled { height: 58px; }
+  .brand { min-width: 158px; gap: 10px; }
+  .brand-mark { width: 42px; height: 42px; }
+  .brand-copy b { font-size: 14px; }
+  .brand-copy small { font-size: 10px; letter-spacing: .13em; }
+  .nav-links a { padding: 10px 12px; font-size: 12px; }
+  .hud-btn, .menu-btn { height: 38px; min-width: 38px; }
+  .top-cta { min-height: 42px; padding: 0 18px; }
+
+  .hero {
+    min-height: 92svh;
+    padding-top: 102px;
+    gap: clamp(24px, 2.6vw, 42px);
+    grid-template-columns: minmax(0, .98fr) minmax(360px, .72fr);
+  }
+  .hero-copy { align-self: center; margin-top: -8px; }
+  .hero-copy h1 {
+    font-size: clamp(60px, 7.2vw, 122px);
+    line-height: .82;
+    letter-spacing: -.085em;
+    max-width: 650px;
+  }
+  .kicker { margin-bottom: 18px; }
+  .hero-name {
+    font-size: clamp(28px, 3.1vw, 42px);
+    margin: 22px 0 6px;
+  }
+  .hero-role,
+  .hero-desc {
+    max-width: 620px;
+    font-size: 15px;
+    line-height: 1.62;
+  }
+  .hero-desc { margin-top: 8px; }
+  .hero-actions { margin-top: 20px; gap: 10px; }
+  .hero-actions .btn-primary,
+  .hero-actions .btn-ghost,
+  .hero-actions .btn-line { min-height: 42px; padding: 0 16px; }
+
+  .hero-stage {
+    min-height: 500px;
+    transform: scale(.94);
+    transform-origin: center right;
+  }
+  .profile-frame {
+    width: min(385px, 34vw);
+    border-radius: 38px;
+    padding: 14px;
+  }
+  .profile-frame::before { inset: 14px; border-radius: 30px; }
+  .profile-frame img,
+  .profile-scan { border-radius: 28px; }
+  .profile-scan { inset: 16px; }
+  .stage-status { top: 9%; left: -18px; }
+  .floating-stat { padding: 14px 16px; border-radius: 20px; }
+  .floating-stat b { font-size: 18px; }
+  .stat-one { right: 18px; top: 24%; }
+  .stat-two { left: 1%; bottom: 18%; }
+  .stat-three { right: 12%; bottom: 8%; }
+
+  .side-social.contact-pills { display: none; }
+
+  .floating-contact-rail {
+    top: auto;
+    right: 22px;
+    bottom: 22px;
+    transform: none !important;
+    grid-auto-flow: column;
+    grid-auto-columns: max-content;
+    align-items: center;
+    gap: 8px;
+    padding: 8px;
+    border-radius: 999px;
+    z-index: 82;
+    background: rgba(8,12,22,.66);
+  }
+  html[data-theme="light"] .floating-contact-rail { background: rgba(255,255,255,.86); }
+  .contact-rail-title {
+    writing-mode: horizontal-tb;
+    padding: 0 10px;
+    align-self: center;
+    font-size: 9px;
+    letter-spacing: .16em;
+  }
+  .contact-icon { width: 42px; height: 42px; border-radius: 999px; }
+  .contact-icon svg { width: 19px; height: 19px; }
+  .contact-icon:hover { transform: translateY(-4px) scale(1.04); }
+  .contact-icon span {
+    right: auto;
+    left: 50%;
+    top: auto;
+    bottom: calc(100% + 10px);
+    transform: translate(-50%, 8px);
+  }
+  .contact-icon:hover span { transform: translate(-50%, 0); opacity: 1; }
+
+  .message-section { padding-top: 76px; }
+  .section-pin h2 {
+    font-size: clamp(38px, 5.2vw, 72px);
+    line-height: .94;
+    max-width: 920px;
+  }
+}
+
+@media (min-width: 1440px) {
+  .hero {
+    width: min(1360px, calc(100vw - 56px));
+    grid-template-columns: minmax(0, 1fr) minmax(360px, .68fr);
+  }
+  .hero-copy h1 { font-size: clamp(66px, 6.8vw, 118px); }
+  .hero-stage { transform: scale(.92); }
+}
+
+@media (max-width: 1040px) {
+  html { scroll-padding-top: 92px; }
+  section[id] { scroll-margin-top: 92px; }
+}
+
+@media (max-width: 720px) {
+  html { scroll-padding-top: 84px; }
+  section[id] { scroll-margin-top: 84px; }
+  .hero { padding-top: 98px; }
+  .hero-copy h1 { font-size: clamp(52px, 15vw, 82px); line-height: .86; }
+  .hero-name { margin-top: 18px; }
+}
